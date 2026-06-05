@@ -1,16 +1,90 @@
-## Hi there 👋
+# Hi, I'm Mino Khosravi
 
-<!--
-**Mino1826/Mino1826** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Junior Backend / Full Stack Developer focused on building practical web applications with Java, Spring Boot, React, Node.js, and Express.js.
 
-Here are some ideas to get you started:
+I enjoy learning backend development, REST API design, database concepts, and clean layered architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+### Backend
+
+- Java
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- REST APIs
+- Node.js
+- Express.js
+
+### Frontend
+
+- JavaScript
+- React
+- Tailwind CSS
+- HTML
+- CSS
+
+### Tools
+
+- Git
+- GitHub
+- Postman
+- Maven
+
+### Database
+
+- H2 Database
+- SQL basics
+
+## Featured Projects
+
+### Task Manager API
+
+A Spring Boot REST API for managing users and tasks.
+
+Main features:
+
+- User CRUD
+- Task CRUD
+- DTO and Mapper pattern
+- Validation
+- Global Exception Handling
+- Pagination and Sorting
+- Filter tasks by status
+- Transaction management
+- H2 database
+
+Repository:
+
+https://github.com/Mino1826/task-manager-api
+
+### Doctor Booking
+
+A React web application for doctor appointment booking.
+
+Repository:
+
+https://github.com/Mino1826/doctor-booking
+
+### EMS Backend
+
+A Java backend project for practicing backend development concepts.
+
+Repository:
+
+https://github.com/Mino1826/ems-backend
+
+## Currently Learning
+
+- Advanced Spring Boot
+- JPA relationships
+- Authentication and Authorization
+- JWT
+- SQL and database design
+- Backend interview preparation
+
+## Contact
+
+GitHub:
+
+https://github.com/Mino1826
