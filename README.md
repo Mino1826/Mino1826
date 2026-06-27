@@ -35,6 +35,8 @@ I enjoy learning backend development, REST API design, database concepts, and cl
 
 - H2 Database
 - SQL basics
+- MongoDB
+- MySQL basics
 
 ## Featured Projects
 
