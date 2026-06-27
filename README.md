@@ -2,12 +2,11 @@
 
 I am a Junior Backend / Full Stack Developer focused on building practical web applications with Java, Spring Boot, React, Node.js, and Express.js.
 
-I enjoy learning backend development, REST API design, database concepts, and clean layered architecture.
+I enjoy developing REST APIs, working with databases, building clean backend architectures, and connecting frontend applications to real backend services.
 
 ## Tech Stack
 
 ### Backend
-
 - Java
 - Spring Boot
 - Spring Data JPA
@@ -17,35 +16,52 @@ I enjoy learning backend development, REST API design, database concepts, and cl
 - Express.js
 
 ### Frontend
-
 - JavaScript
 - React
+- Vite
 - Tailwind CSS
 - HTML
 - CSS
 
-### Tools
+### Databases
+- MySQL
+- MongoDB
+- H2 Database
+- SQL basics
 
+### Tools
 - Git
 - GitHub
 - Postman
 - Maven
-
-### Database
-
-- H2 Database
-- SQL basics
-- MongoDB
-- MySQL basics
+- IntelliJ IDEA
+- MySQL Workbench
 
 ## Featured Projects
 
-### Task Manager API
+### Respect — Full Stack E-Commerce App
 
-A Spring Boot REST API for managing users and tasks.
+A bilingual full-stack e-commerce application for a candle shop, built with React, Node.js, Express.js, MongoDB, Cloudinary, JWT authentication, and an admin dashboard.
 
 Main features:
+- Customer-facing storefront
+- Admin dashboard
+- Product management
+- Shopping cart
+- Image upload with Cloudinary
+- JWT authentication
+- MongoDB database
+- Persian / English language support
+- RTL layout support
 
+Repository:  
+https://github.com/Mino1826/Respect
+
+### Task Manager API
+
+A Spring Boot REST API for managing users and tasks using a clean layered architecture.
+
+Main features:
 - User CRUD
 - Task CRUD
 - DTO and Mapper pattern
@@ -56,25 +72,36 @@ Main features:
 - Transaction management
 - H2 database
 
-Repository:
-
+Repository:  
 https://github.com/Mino1826/task-manager-api
 
-### Doctor Booking
+### Employee Management System
 
-A React web application for doctor appointment booking.
+A full-stack employee management project built with Spring Boot, MySQL, React, Vite, and Tailwind CSS.
 
-Repository:
+Main features:
+- Employee CRUD
+- Spring Boot REST API
+- MySQL database connection
+- React frontend
+- API integration between frontend and backend
 
+Repository:  
+https://github.com/Mino1826/Java-Full-Stack-Developer
+
+### Doctor Booking App
+
+A responsive React web application for doctor appointment booking.
+
+Main features:
+- Browse doctors
+- View doctor details
+- Appointment booking UI
+- Responsive design
+- Client-side routing
+
+Repository:  
 https://github.com/Mino1826/doctor-booking
-
-### EMS Backend
-
-A Java backend project for practicing backend development concepts.
-
-Repository:
-
-https://github.com/Mino1826/ems-backend
 
 ## Currently Learning
 
@@ -84,9 +111,13 @@ https://github.com/Mino1826/ems-backend
 - JWT
 - SQL and database design
 - Backend interview preparation
+- Full-stack project development
+
+## Goals
+
+I am currently improving my backend and full-stack development skills by building real-world projects, practicing REST API design, database relationships, authentication, and clean code principles.
 
 ## Contact
 
-GitHub:
-
+GitHub:  
 https://github.com/Mino1826
